@@ -1,0 +1,7 @@
+driving_budget_h,existing_scenarios_with_shortage,existing_largest_shortage_persons,existing_counties_short_in_every_dispatch,stock_requirement_one_event_intact_persons,stock_requirement_one_event_coexposed_persons,stock_requirement_two_events_intact_persons,stock_requirement_two_events_coexposed_persons,necessary_depots_two_events_coexposed,existing_one_event_scenarios_with_shortage,existing_one_event_largest_shortage_persons,existing_equal_stocks_scenarios_with_shortage,existing_equal_stocks_largest_shortage_persons,existing_equal_stocks_counties_short_in_every_dispatch
+5,39,16883.100000000002,Shiqu,1509.1000000000004,9799.740000000002,1509.1000000000004,84415.5,,1,9799.740000000002,39,17275.70666666667,Shiqu
+7,3,3660.9,Shiqu,0.0,0.0,0.0,3660.9000000000024,Baiyu; Ganzi,0,0.0,3,21.2400000000016,Shiqu
+8,3,3660.9,Shiqu,0.0,0.0,0.0,3660.9000000000024,Baiyu; Ganzi,0,0.0,3,21.2400000000016,Shiqu
+9,0,0.0,,0.0,0.0,0.0,0.0,,0,0.0,0,0.0,
+10,0,0.0,,0.0,0.0,0.0,0.0,,0,0.0,0,0.0,
+12,0,0.0,,0.0,0.0,0.0,0.0,,0,0.0,0,0.0,

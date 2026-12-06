@@ -1,0 +1,4 @@
+budget_from_h,budget_to_h,stock_requirement_from_persons,stock_requirement_to_persons,planning_difference_persons,upgrade_requirement_persons
+12,10,0.0,0.0,0.0,0.0
+10,8,0.0,3660.9000000000024,3660.9000000000024,3660.9000000000024
+7,5,3660.9000000000024,84415.5,80754.59999999999,84415.49999673762

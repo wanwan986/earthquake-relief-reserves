@@ -1,0 +1,4 @@
+event,epicentral_county,footprint_radius_km,counties_in_footprint,n_counties_in_footprint,counties_named_in_VII_zone,n_counties_named,named_list_complete,n_in_common,named_not_in_footprint,in_footprint_not_named
+Lushan 2013,Lushan,40,Baoxing; Lushan; Mingshan; Tianquan; Yucheng,5,Lushan; Tianquan; Baoxing; Yingjing; Mingshan,5,False,4,Yingjing,Yucheng
+Jiuzhaigou 2017,Jiuzhaigou,40,Jiuzhaigou,1,Jiuzhaigou; Ruoergai; Songpan,3,True,1,Ruoergai; Songpan,
+Luding 2022,Luding,40,Kangding; Luding,2,Luding; Shimian; Kangding; Jiulong; Hanyuan; Yingjing; Tianquan,7,True,2,Shimian; Jiulong; Hanyuan; Yingjing; Tianquan,

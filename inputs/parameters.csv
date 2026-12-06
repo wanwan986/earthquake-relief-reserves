@@ -1,0 +1,14 @@
+parameter,symbol,baseline,other_values,unit,basis,note
+Delivery target,T_tar,8,10; 12,h,O,promised hours from the earthquake until relief reaches the county seat
+Dispatch time,a,0,3 (limit for the first truck),h,O,time that passes before the trucks leave
+Driving budget,T = T_tar - a,8,5; 7; 9; 10; 12,h,O,the stock requirement is also computed at every driving budget from 5 to 12 h
+Footprint radius,r,40,20; 80,km,D,radius around the seat of the struck county
+Share needing relief,s,0.2,0.1; 0.4,fraction of the population of an affected county,D,
+Existing stock per inhabitant,sigma0,0.1,0; 0.15; equal stocks,persons supplied per inhabitant,"D, A",equal stocks: the same total held in equal amounts by the 39 county depots
+Fraction retained by a damaged depot,rho,0.2,0; 0.5; 1,fraction of the stock of a depot inside a footprint,A,
+Share kept by a helping depot,beta,0,0.5; 1,fraction of the existing stock of a helping depot,A,
+Mobile reserve,M,0,5000; 10000; 20000; 40000,persons,A,supplies delivered by air to any affected county in time
+Stock of the hub,,ample,critical capacity computed,persons,A,"design capacity of the hub: 216,500 persons"
+Event family,,all pairs,single events; catalogue-based,,A,all pairs: the 39 single events and every pair of distinct counties (two-event family); single events: the one-event family; catalogue-based: earthquakes only in the counties of the last row
+Speeds by class of road,,motorway 80; trunk 60; primary 40; secondary 30,read as a factor on T,km/h,"O, A",OpenStreetMap road classes; links take the speed of their class
+Counties of the catalogue-based event family,,,Baoxing; Batang; Daofu; Jiuzhaigou; Kangding; Litang; Luding; Luhuo; Lushan; Mingshan; Tianquan; Yucheng,,,seats within 40 km of an epicentre of moment magnitude 6.5 or more in the bulletin of the International Seismological Centre since 1904

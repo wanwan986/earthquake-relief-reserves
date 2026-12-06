@@ -1,0 +1,48 @@
+quantity,event_family,retained_fraction_rho,step_position_h,depot_pairs_entering_budget,value_below_step,value_above_step
+stock requirement,one event,1,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,1509.1000000000004,0.0
+stock requirement,one event,0.2,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,9799.740000000002,3847.34
+stock requirement,one event,0.2,6.67703389266999,Shiqu->Ganzi; Ganzi->Shiqu,3847.34,0.0
+stock requirement,up to two events,1,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,1509.1000000000004,0.0
+stock requirement,up to two events,0.2,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,84415.5,16283.300000000003
+stock requirement,up to two events,0.2,6.67703389266999,Shiqu->Ganzi; Ganzi->Shiqu,16283.300000000003,3660.9000000000024
+stock requirement,up to two events,0.2,8.202619206528782,Shiqu->Luhuo; Luhuo->Shiqu,3660.9000000000024,0.0
+safe stock ratio,one event,1,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,0.5392636919474437,0.4117338567098003
+safe stock ratio,one event,1,6.67703389266999,Shiqu->Ganzi; Ganzi->Shiqu,0.4117338567098003,0.31946349688807235
+safe stock ratio,one event,1,8.202619206528782,Shiqu->Luhuo; Luhuo->Shiqu,0.31946349688807235,0.2788967172790932
+safe stock ratio,one event,1,8.414045221104516,Xinlong->Shiqu; Shiqu->Xinlong,0.2788967172790932,0.24835362346625772
+safe stock ratio,one event,1,9.012583508783212,Shiqu->Batang; Batang->Shiqu,0.24835362346625772,0.2217948964894371
+safe stock ratio,one event,1,9.43701676392121,Shiqu->Daofu; Daofu->Shiqu,0.2217948964894371,0.19905498199279711
+safe stock ratio,one event,1,10.158927016183398,Shiqu->Seda; Seda->Shiqu,0.19905498199279711,0.17705781249466096
+safe stock ratio,one event,1,10.588732939244487,Shiqu->Rangtang; Rangtang->Shiqu,0.17705781249466096,0.16450074208116067
+safe stock ratio,one event,1,10.779190001101808,Shiqu->Litang; Litang->Shiqu,0.16450074208116067,0.1486250821049854
+safe stock ratio,one event,0.2,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,0.9484243414851112,0.6139664890522453
+safe stock ratio,one event,0.2,6.67703389266999,Shiqu->Ganzi; Ganzi->Shiqu,0.6139664890522453,0.429138856750532
+safe stock ratio,one event,0.2,8.202619206528782,Shiqu->Luhuo; Luhuo->Shiqu,0.429138856750532,0.35899466390647494
+safe stock ratio,one event,0.2,8.414045221104516,Xinlong->Shiqu; Shiqu->Xinlong,0.35899466390647494,0.30993176494795044
+safe stock ratio,one event,0.2,9.012583508783212,Shiqu->Batang; Batang->Shiqu,0.30993176494795044,0.26963844048742186
+safe stock ratio,one event,0.2,9.43701676392121,Shiqu->Daofu; Daofu->Shiqu,0.26963844048742186,0.23675713117971223
+safe stock ratio,one event,0.2,10.158927016183398,Shiqu->Seda; Seda->Shiqu,0.23675713117971223,0.20627604002869426
+safe stock ratio,one event,0.2,10.588732939244487,Shiqu->Rangtang; Rangtang->Shiqu,0.20627604002869426,0.18942981867687753
+safe stock ratio,one event,0.2,10.779190001101808,Shiqu->Litang; Litang->Shiqu,0.18942981867687753,0.16868129972153661
+safe stock ratio,up to two events,1,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,0.5392636919474437,0.4117338567098003
+safe stock ratio,up to two events,1,6.67703389266999,Shiqu->Ganzi; Ganzi->Shiqu,0.4117338567098003,0.31946349688807235
+safe stock ratio,up to two events,1,8.202619206528782,Shiqu->Luhuo; Luhuo->Shiqu,0.31946349688807235,0.2788967172790932
+safe stock ratio,up to two events,1,8.414045221104516,Xinlong->Shiqu; Shiqu->Xinlong,0.2788967172790932,0.26616077537374
+safe stock ratio,up to two events,1,8.594111693057021,Dege->Danba; Danba->Dege,0.26616077537374,0.24896424138940637
+safe stock ratio,up to two events,1,8.623586677722907,Yajiang->Dege; Dege->Yajiang,0.24896424138940637,0.24835362346625772
+safe stock ratio,up to two events,1,9.012583508783212,Shiqu->Batang; Batang->Shiqu,0.24835362346625772,0.22450979934016838
+safe stock ratio,up to two events,1,9.09468557790326,Maerkang->Dege; Dege->Maerkang,0.22450979934016838,0.2217948964894371
+safe stock ratio,up to two events,1,9.43701676392121,Shiqu->Daofu; Daofu->Shiqu,0.2217948964894371,0.2031935781630476
+safe stock ratio,up to two events,1,9.595786303014167,Kangding->Dege; Dege->Kangding,0.2031935781630476,0.19905498199279711
+safe stock ratio,up to two events,1,10.158927016183398,Shiqu->Seda; Seda->Shiqu,0.19905498199279711,0.17705781249466096
+safe stock ratio,up to two events,1,10.588732939244487,Shiqu->Rangtang; Rangtang->Shiqu,0.17705781249466096,0.16450074208116067
+safe stock ratio,up to two events,1,10.779190001101808,Shiqu->Litang; Litang->Shiqu,0.16450074208116067,0.1486250821049854
+safe stock ratio,up to two events,0.2,6.043529492274679,Shiqu->Baiyu; Baiyu->Shiqu,2.696318459737219,1.0579221919374435
+safe stock ratio,up to two events,0.2,6.67703389266999,Shiqu->Ganzi; Ganzi->Shiqu,1.0579221919374435,0.6072590049045747
+safe stock ratio,up to two events,0.2,8.202619206528782,Shiqu->Luhuo; Luhuo->Shiqu,0.6072590049045747,0.4757255258398289
+safe stock ratio,up to two events,0.2,8.414045221104516,Xinlong->Shiqu; Shiqu->Xinlong,0.4757255258398289,0.3932344236169083
+safe stock ratio,up to two events,0.2,9.012583508783212,Shiqu->Batang; Batang->Shiqu,0.3932344236169083,0.3305604021600794
+safe stock ratio,up to two events,0.2,9.43701676392121,Shiqu->Daofu; Daofu->Shiqu,0.3305604021600794,0.28246725813265744
+safe stock ratio,up to two events,0.2,10.158927016183398,Shiqu->Seda; Seda->Shiqu,0.28246725813265744,0.24013244787587526
+safe stock ratio,up to two events,0.2,10.588732939244487,Shiqu->Rangtang; Rangtang->Shiqu,0.24013244787587526,0.21760438429799792
+safe stock ratio,up to two events,0.2,10.779190001101808,Shiqu->Litang; Litang->Shiqu,0.21760438429799792,0.19066376223925466
